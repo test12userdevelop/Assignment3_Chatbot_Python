@@ -1,0 +1,45 @@
+timestamp,engine,question,answer,latency_ms,crc8_hex
+2025-11-03 13:42:43,Local,How do i Enrol?,Use Enrolment Online → My Enrolment → Add classes. Check prerequisites in the handbook before enrolling.,0.0,EC
+2025-11-03 13:42:54,Local,Can I drop a course after census date?,"You can drop a course via Enrolment Online before the census date. After census date, financial/academic penalties may apply.",0.0,87
+2025-11-03 13:43:08,Local,What is credit transfer?,Credit transfer requires approval from your Program Coordinator. Submit an application with evidence in Enrolment Online.,0.0,F4
+2025-11-03 13:43:26,Local,Tell me about COSC1111,"COSC1111 – Data Communication and Net-Centric Computing (12cp)
+This course provides a broad introduction to the fundamentals of data communication and network technology. Topics include communication principles, models, protocols, and applications relevant to networked environments.",0.0,28
+2025-11-03 13:43:38,Local,Show me Year 2 courses,"Year 1: Programming Studio 1, Programming Bootcamp 1, Introduction to Cyber Security, Data Communication and Net-Centric Computing, Security in Computing and Information Technology, Essentials of IT & Ethics
+Year 2: Cloud Foundations, Software Engineering Fundamentals for IT, Computer and Internet Forensics, Security Testing, Cloud Security, Blockchain Technology Fundamentals
+Year 3: Innovation Ecosystem and the Future of Work, Cyber Security Attack Analysis and Incidence Response, Software Engineering Project Management, Introduction to Cybersecurity Governance, Cyber Security Capstone Project, Major/Minor Course
+Year 4: Approved Industry Experience 1, Software Engineering Principles and Practice 1, Approved Industry Experience 2, Software Engineering Principles and Practice 2",0.0,5E
+2025-11-03 13:43:50,Local,Who teaches COSC1111?,"COSC1111 – Data Communication and Net-Centric Computing (12cp)
+This course provides a broad introduction to the fundamentals of data communication and network technology. Topics include communication principles, models, protocols, and applications relevant to networked environments.",0.0,28
+2025-11-03 13:43:59,Local,List all core subjects in Year 1,"Year 1: Programming Studio 1, Programming Bootcamp 1, Introduction to Cyber Security, Data Communication and Net-Centric Computing, Security in Computing and Information Technology, Essentials of IT & Ethics
+Year 2: Cloud Foundations, Software Engineering Fundamentals for IT, Computer and Internet Forensics, Security Testing, Cloud Security, Blockchain Technology Fundamentals
+Year 3: Innovation Ecosystem and the Future of Work, Cyber Security Attack Analysis and Incidence Response, Software Engineering Project Management, Introduction to Cybersecurity Governance, Cyber Security Capstone Project, Major/Minor Course
+Year 4: Approved Industry Experience 1, Software Engineering Principles and Practice 1, Approved Industry Experience 2, Software Engineering Principles and Practice 2",0.0,5E
+2025-11-03 13:44:13,Local,Can I get help?,"I can help with: enrol, drop, credit transfer, and course info by code (e.g., COSC1111). Try asking:
+• How do I enrol?
+• Can I drop a course?
+• What is credit transfer?
+• Tell me about COSC1111",0.0,68
+2025-11-03 13:44:23,Local,How many credit points is COSC1125 worth?,Credit transfer requires approval from your Program Coordinator. Submit an application with evidence in Enrolment Online.,0.0,F4
+2025-11-03 13:44:36,Local,Explain enrolment process briefly,Use Enrolment Online → My Enrolment → Add classes. Check prerequisites in the handbook before enrolling.,0.0,EC
+2025-11-03 13:48:33,Local,asdfgh enrolment?,Use Enrolment Online → My Enrolment → Add classes. Check prerequisites in the handbook before enrolling.,0.0,EC
+2025-11-03 13:48:45,Local,Can I enrol and drop courses in the same semester?,Use Enrolment Online → My Enrolment → Add classes. Check prerequisites in the handbook before enrolling.,0.0,EC
+2025-11-03 13:55:34,Local,asdfgh enrolment?,Use Enrolment Online → My Enrolment → Add classes. Check prerequisites in the handbook before enrolling.,0.0,EC
+2025-11-03 13:55:57,Local,How do I enrol?,Use Enrolment Online → My Enrolment → Add classes. Check prerequisites in the handbook before enrolling.,0.0,EC
+2025-11-03 13:56:16,Local,I need to attend some classes,INTE2625 – Introduction to Cyber Security,1.0,1F
+2025-11-03 14:09:30,Local,ZZZZ?,"Sorry, I don't have that. I can help with: enrol, drop, credit transfer, and course info by code (e.g., COSC1111). Try asking:
+• How do I enrol?
+• Can I drop a course?
+• What is credit transfer?
+• Tell me about COSC1111",0.0,4B
+2025-11-04 10:19:36,Local,How do I enrol?,Use Enrolment Online → My Enrolment → Add classes. Check prerequisites in the handbook before enrolling.,0.0,EC
+2025-11-04 10:20:18,Local,Tell me about COSC1111,"COSC1111 – Data Communication and Net-Centric Computing (12cp)
+This course provides a broad introduction to the fundamentals of data communication and network technology. Topics include communication principles, models, protocols, and applications relevant to networked environments.",0.0,28
+2025-11-04 10:20:43,Local,List all core subjects in Year 1,"Year 1: Programming Studio 1, Programming Bootcamp 1, Introduction to Cyber Security, Data Communication and Net-Centric Computing, Security in Computing and Information Technology, Essentials of IT & Ethics
+Year 2: Cloud Foundations, Software Engineering Fundamentals for IT, Computer and Internet Forensics, Security Testing, Cloud Security, Blockchain Technology Fundamentals
+Year 3: Innovation Ecosystem and the Future of Work, Cyber Security Attack Analysis and Incidence Response, Software Engineering Project Management, Introduction to Cybersecurity Governance, Cyber Security Capstone Project, Major/Minor Course
+Year 4: Approved Industry Experience 1, Software Engineering Principles and Practice 1, Approved Industry Experience 2, Software Engineering Principles and Practice 2",0.0,5E
+2025-11-04 10:21:16,Local,ZZZZ?,"Sorry, I don't have that. I can help with: enrol, drop, credit transfer, and course info by code (e.g., COSC1111). Try asking:
+• How do I enrol?
+• Can I drop a course?
+• What is credit transfer?
+• Tell me about COSC1111",1.0,4B
